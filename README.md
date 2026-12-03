@@ -19,3 +19,11 @@ Camera  | 8MPx, LED Flash
 ![Acer Liquid Z500](https://image.ibb.co/hiJoyF/Z500.png "LineageOS on Acer Liquid Z500")
 
 This branch is for building LineageOS 13.0 (or Android Marshmallow 6.0.1 AOSP based ROMs) ROMs.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
